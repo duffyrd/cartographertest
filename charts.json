@@ -1,0 +1,251 @@
+[
+  {
+    "slug": "01-taiwan-chip-dominance",
+    "title": "Taiwan's grip on advanced chipmaking",
+    "type": "d3-bars",
+    "csv": "Category,Share\nAdvanced logic \u2014 3nm (TSMC),0.90\nAdvanced logic \u2014 5nm (TSMC),0.88\nAdvanced packaging \u2014 CoWoS,0.82\nAll Taiwanese foundries,0.70\nGlobal foundry revenue (TSMC),0.60\nOSAT (assembly & test),0.50\n",
+    "metadata": {
+      "describe": {
+        "intro": "Estimated share of global output or capacity sitting on one island.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "axes": {
+        "labels": "Category",
+        "values": "Share"
+      },
+      "visualize": {
+        "value-label-format": "0%",
+        "value-label-visibility": "always",
+        "base-color": "#1f4e79",
+        "sort-bars": false,
+        "show-value-labels": true
+      }
+    }
+  },
+  {
+    "slug": "02-us-taiwan-trade-record",
+    "title": "US\u2013Taiwan goods trade hit a record $256B in 2024",
+    "type": "d3-bars-split",
+    "csv": "Flow,2023,2024\nUS imports from Taiwan,116.4,201.4\nUS exports to Taiwan,42.6,54.7\n",
+    "metadata": {
+      "describe": {
+        "intro": "US imports from Taiwan surged 73% YoY to $201.4B \u2014 the largest absolute increase of any US trading partner, driven by the AI supercycle. Exports rose 28.5% to $54.7B. Figures in $ billions.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "axes": {
+        "labels": "Flow"
+      },
+      "visualize": {
+        "value-label-format": "$0.0'B'",
+        "value-label-visibility": "always",
+        "color-category": {
+          "map": {
+            "2023": "#cccccc",
+            "2024": "#1f4e79"
+          }
+        },
+        "show-value-labels": true
+      }
+    }
+  },
+  {
+    "slug": "03-us-arms-backlog",
+    "title": "A $32B US arms backlog \u2014 led by December 2024's record package",
+    "type": "d3-bars-stacked",
+    "csv": "Component,Amount\nDecember 2024 package (largest ever),11\nPrior undelivered orders,21\n",
+    "metadata": {
+      "describe": {
+        "intro": "White House notified Congress of $11B in new Foreign Military Sales in December 2024 \u2014 HIMARS, ATACMs, self-propelled howitzers and drones \u2014 bringing the total US arms sale backlog to ~$32B. Values in $ billions.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "axes": {
+        "labels": "Component",
+        "values": "Amount"
+      },
+      "visualize": {
+        "value-label-format": "$0'B'",
+        "value-label-visibility": "always",
+        "color-category": {
+          "map": {
+            "December 2024 package (largest ever)": "#b91c1c",
+            "Prior undelivered orders": "#9ca3af"
+          }
+        }
+      }
+    }
+  },
+  {
+    "slug": "04-fabless-ic-share",
+    "title": "Fabless designers' share of global IC sales grew 2.5x in a decade",
+    "type": "column-chart",
+    "csv": "Year,Fabless share of global IC sales\n2011,0.14\n2021,0.35\n",
+    "metadata": {
+      "describe": {
+        "intro": "The fabless paradigm Morris Chang predicted ate the world. Share of worldwide IC sales booked by fabless designers jumped ~2.5x between 2011 and 2021.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "axes": {
+        "labels": "Year"
+      },
+      "visualize": {
+        "value-label-format": "0%",
+        "value-label-visibility": "always",
+        "base-color": "#1f4e79"
+      }
+    }
+  },
+  {
+    "slug": "05-defense-supplementals",
+    "title": "Taiwan's dueling defense supplementals, in NT$ billions",
+    "type": "d3-bars",
+    "csv": "Proposal,Amount (NT$B)\nLai / DPP cabinet package,1250\nKMT + TPP counter-proposal,400\n",
+    "metadata": {
+      "describe": {
+        "intro": "President Lai's 8-year, NT$1.25T (~$40B) special defense package \u2014 intended to stand up a 'T-Dome' and nudge defense spending toward 3% of GDP \u2014 has been blocked in the Legislative Yuan by the opposition's NT$400B (~$12.5B) counter-proposal.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "axes": {
+        "labels": "Proposal",
+        "values": "Amount (NT$B)"
+      },
+      "visualize": {
+        "value-label-format": "0,0",
+        "value-label-visibility": "always",
+        "color-category": {
+          "map": {
+            "Lai / DPP cabinet package": "#15803d",
+            "KMT + TPP counter-proposal": "#1d4ed8"
+          }
+        }
+      }
+    }
+  },
+  {
+    "slug": "06-defense-gdp-targets",
+    "title": "Taiwan's defense budget vs. the % of GDP targets being floated",
+    "type": "d3-bars",
+    "csv": "Benchmark,Share of GDP\nCurrent (FY2025 budget proposal),0.0245\nLai near-term target,0.03\nRet. Adm. Montgomery (\"soon thereafter\"),0.035\nTrump advisors' target,0.05\n",
+    "metadata": {
+      "describe": {
+        "intro": "Senior US advisors are urging Taipei toward 5% of GDP. Retired Rear Adm. Mark Montgomery told Taiwanese lawmakers to move to 3.5% quickly and ~5% soon after. Lai's plan would move overall spending to roughly 3%. Current budget proposal sits at ~2.45%.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "axes": {
+        "labels": "Benchmark",
+        "values": "Share of GDP"
+      },
+      "visualize": {
+        "value-label-format": "0.0%",
+        "value-label-visibility": "always",
+        "base-color": "#1f4e79",
+        "sort-bars": false
+      }
+    }
+  },
+  {
+    "slug": "07-pla-pressure-index",
+    "title": "PLA military pressure on Taiwan escalated ~300% in 2024",
+    "type": "column-chart",
+    "csv": "Period,Pressure index\nPre-2024 baseline,100\n2024,400\n",
+    "metadata": {
+      "describe": {
+        "intro": "INDOPACOM commander Adm. Sam Paparo told the Senate Armed Services Committee the PLA 'escalated military pressure against Taiwan by 300 percent in 2024,' driven by ADIZ entries and centerline crossings. Indexed here with pre-2024 baseline = 100.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "axes": {
+        "labels": "Period"
+      },
+      "visualize": {
+        "value-label-format": "0,0",
+        "value-label-visibility": "always",
+        "base-color": "#b91c1c"
+      }
+    }
+  },
+  {
+    "slug": "08-tsmc-road-to-crown",
+    "title": "The road to TSMC's foundry crown, 1987\u20132024",
+    "type": "tables",
+    "csv": "Year,Milestone\n1987,\"TSMC spun out of ITRI with Philips as sole anchor investor \u2014 Intel, TI, Motorola, AMD, Panasonic and Sony had all declined.\"\n1990,\"Dan Goldin tours the early TSMC line: 'We could not measure up in 1990 to Morris Chang.'\"\n1994,\"Goldin returns as NASA Administrator: 'They were pulling farther ahead.' Intel's Andy Grove wants to talk space, not survival.\"\n\"Late 1990s\",\"Nvidia moves GeForce production to TSMC and effectively never looks back.\"\n2008,\"AMD spins out its fabs into what becomes GlobalFoundries \u2014 fabless goes mainstream.\"\n2014,\"Apple moves A-series production (A8) to TSMC; by A11/A12, TSMC is the sole iPhone AP supplier.\"\n2018,\"GlobalFoundries kills its 7nm program. Any leading-edge designer now has to take the Hsinchu road.\"\n2020,\"Nvidia's Ampere debuts on TSMC; Hopper and Blackwell follow.\"\n2024,\"Intel contracts Arrow Lake's compute tile to TSMC N3 \u2014 its own name, TSMC's silicon.\"\n",
+    "metadata": {
+      "describe": {
+        "intro": "A 37-year arc from an ITRI spin-out inside a repurposed government building to the sole maker of leading-edge compute for Nvidia, AMD, Apple, Google, Microsoft, AWS \u2014 and even Intel.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "visualize": {
+        "show-header": true,
+        "striped": true,
+        "header": {
+          "bgColor": "#1f4e79",
+          "color": "#ffffff"
+        },
+        "searchable": false,
+        "sortable": false
+      }
+    }
+  },
+  {
+    "slug": "09-gray-zone-ladder",
+    "title": "The gray-zone ladder: how pressure gets applied short of war",
+    "type": "tables",
+    "csv": "Rung,Level,What it looks like\n1,Full invasion,\"Triggers the Taiwan Relations Act and any mutual-defense language. Catastrophic and illegal.\"\n2,Blockade,\"An act of war in its own right \u2014 cuts the island off from commerce and resupply.\"\n3,Quarantine,\"Legally ambiguous but economically unmistakable \u2014 selective interdiction of shipping.\"\n4,Maritime coercion,\"Coast guard boardings, AIS-spoofing 'fishing' vessels near sensor arrays, cutters rehearsing 'law enforcement' seizures.\"\n5,Air pressure,\"PLA fighters, bombers and drones drift across old Strait centerlines daily; every ADIZ incursion must be met.\"\n6,Subsea interference,\"PLA-linked dredgers and carriers 'accidentally' damaging subsea cables (e.g., the Hai Hong Gong 66 on the Matsu link).\"\n7,\"Large-scale drills\",\"'Justice Mission'-style exercises ringing the island with live fire and rehearsing economic isolation.\"\n8,\"Cyber & disinformation\",\"Election-timed intrusion attempts and influence operations \u2014 plausibly deniable, persistent.\"\n",
+    "metadata": {
+      "describe": {
+        "intro": "From full invasion at the top to ambient, plausibly-deniable pressure at the bottom. Most of the action today lives below the threshold of war.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "visualize": {
+        "show-header": true,
+        "striped": true,
+        "header": {
+          "bgColor": "#1f2937",
+          "color": "#ffffff"
+        },
+        "searchable": false,
+        "sortable": false
+      }
+    }
+  },
+  {
+    "slug": "10-taiwan-stack",
+    "title": "Why the center of gravity runs through Taiwan",
+    "type": "tables",
+    "csv": "Layer,Taiwan share,Anchor players\nAdvanced logic \u2014 3nm,~90%,TSMC\nAdvanced logic \u2014 5nm,~88%,TSMC\nAdvanced packaging \u2014 CoWoS,~80\u201385%,TSMC (plus ASE)\nAll foundry output,~70%,\"TSMC, UMC, PSMC, Vanguard\"\nOSAT (assembly & test),~50%,\"ASE, SPIL\"\nSmartphone SoC designs,~33%,MediaTek\nDisplay drivers,dominant,\"Novatek, Himax, Raydium\"\nServer ODMs,dominant,\"Quanta, Inventec, Wistron, Foxconn\"\nLaptop/notebook ODMs,dominant,\"Quanta, Compal, Wistron, Inventec\"\n",
+    "metadata": {
+      "describe": {
+        "intro": "Layer by layer: where Taiwan sits in the global digital-hardware stack. Shares are per the draft; 'dominant' = the draft's language where a precise global share is not stated.",
+        "source-name": "Per Aspera analysis; figures cited in article",
+        "source-url": "https://www.peraspera.us/confessions-of-a-reformed-taiwan-theorycrafter/",
+        "byline": "Per Aspera"
+      },
+      "visualize": {
+        "show-header": true,
+        "striped": true,
+        "header": {
+          "bgColor": "#1f4e79",
+          "color": "#ffffff"
+        },
+        "searchable": false,
+        "sortable": false
+      }
+    }
+  }
+]
